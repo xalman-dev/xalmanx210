@@ -2,7 +2,7 @@
 
 **Developer | Bot Creator | API Creator | Website Developer**
 
-I'm a passionate developer who loves building creative projects, developing Messenger bots, creating APIs, and designing websites.
+I'm a passionate developer who loves building creative projects, developing Messenger bots, creating APIs, and designing websites — turning ideas into real, working software with JavaScript and Node.js.
 
 ## 🚀 What I Do
 
